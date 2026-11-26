@@ -1,0 +1,43 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Nueva Reserva</title>
+    <style>
+      body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      Helvetica, Arial, sans-serif; background-color: #f7f7f7; margin: 0;
+      padding: 0; line-height: 1.6; } .container { max-width: 650px; margin:
+      20px auto; padding: 30px; background-color: #ffffff; border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); border: 1px solid #e0e0e0; }
+      header { text-align: center; padding-bottom: 20px; border-bottom: 2px
+      solid #03912e; /* Mantenemos tu color verde */ } header h1 { margin: 0;
+      color: #03912e; font-size: 28px; /* Un poco más grande */ font-weight:
+      700; } /* Estilos para el H2 que faltaban */ h2 { font-size: 22px;
+      font-weight: 600; color: #333; margin-top: 25px; margin-bottom: 20px;
+      text-align: center; } ul { list-style-type: "✅"; /* Un checkmark se ve
+      bien para una confirmación */ padding-left: 30px; background-color:
+      #fcfcfc; border: 1px solid #eee; border-radius: 8px; padding-top: 20px;
+      padding-bottom: 20px; } li { margin: 12px 0; font-size: 16px; color: #555;
+      padding-left: 10px; /* Espacio entre el emoji y el texto */ } li strong {
+      color: #111; /* Hacemos la etiqueta más oscura */ font-weight: 600;
+      margin-right: 8px; } footer { text-align: center; margin-top: 30px;
+      font-size: 14px; color: #888; /* Un gris más suave */ border-top: 1px
+      solid #e0e0e0; padding-top: 20px; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Reserva de Casa de Cumpleaños 🎉</h1>
+      </header>
+      <h2>Notificación de Nueva Reserva</h2>
+      <ul>
+        <li><strong>Fecha de reserva:</strong> {{fecha}}</li>
+        <li><strong>Salón:</strong> {{salon}}</li>
+        <li><strong>Turno:</strong> {{turno}}</li>
+      </ul>
+      <footer>
+        <p>&copy; 2025 Reserva de Casa de Cumpleaños</p>
+      </footer>
+    </div>
+  </body>
+</html>
